@@ -1,1 +1,1 @@
-This page will include info on the FED3 analysis program, [FED_Viz](https://github.com/KravitzLabAnalyses/FED3_Viz)
+This page will include info on the FED3 analysis program, [FED_Viz](https://github.com/KravitzLabAnalyses/FED3_Viz).
