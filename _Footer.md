@@ -1,1 +1,2 @@
-https://kravitzlabdevices.github.io/FED3/                   www.kravitzlab.com
+https://kravitzlabdevices.github.io/FED3/ \
+https://www.kravitzlab.com
