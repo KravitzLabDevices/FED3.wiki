@@ -1,1 +1,1 @@
-See: https://github.com/KravitzLabAnalyses/FED3_Viz
+Tom Earnest, a research technician in our lab wrote a full-featured GUI for analyzing FED3 data.  Check it out [here](https://github.com/KravitzLabAnalyses/FED3_Viz)! 
