@@ -1,1 +1,1 @@
-See: https://github.com/KravitzLabAnalyses/FED3_Viz/edit/master/Manual.md
+See: https://github.com/KravitzLabAnalyses/FED3_Viz
