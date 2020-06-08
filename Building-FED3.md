@@ -11,4 +11,4 @@ This page assumes you already have assembled FED3 electronics, either from the D
 [M3 set screw, 6mm](https://www.amazon.com/gp/product/B01AXVS7RS/)<p>
 
 3. Assemble FED3 following the instructions in this video.<br>
-[![](http://img.youtube.com/vi/y50NpnxcQCg/0.jpg)](http://www.youtube.com/watch?v=y50NpnxcQCg "FED assembly instructions")
+[![](https://github.com/KravitzLabDevices/FED3/blob/master/photos/VideoThumbnail.png)](http://www.youtube.com/watch?v=y50NpnxcQCg "FED assembly instructions")
