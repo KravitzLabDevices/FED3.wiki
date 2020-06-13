@@ -9,7 +9,7 @@ The most common printer we have used to design and print FED3 is the [Sindoh 3DW
 
 ## HP MultijetFusion (Nylon PA12)
 ![HP MJF Nylon](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/FED3.png)
-We really like the [HP Multijet Fusion] (https://www8.hp.com/us/en/printers/3d-printers/products/multi-jet-fusion-5200.html) prints in Nylon PA12.  This printer is out of our price range to own, but we use [Shapeways](https://www.shapeways.com/) to print these parts. These prints are expensive (~$150 to print all parts) but the parts are beautiful.
+We really like the [HP Multijet Fusion] (https://www8.hp.com/us/en/printers/3d-printers/products/multi-jet-fusion-5200.html) prints in Nylon PA12.  This printer is out of our price range to own, but we use [Shapeways](https://www.shapeways.com/) to print these parts. These prints are expensive (~$150 to print all parts) but the parts are beautiful.  They do offer an [education discount](https://www.shapeways.com/education-discount) for students and educators. 
 
 ## Markforged Mark II (Onxy)
 A colleague printed FED3 with the [Markforged Mark II[(https://markforged.com/mark-two/), and reported that it came out great!  More details to come.
