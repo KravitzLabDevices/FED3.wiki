@@ -19,4 +19,4 @@ To reduce damage to the front of FED from the mice chewing on it, we have the pe
 
 ## Clear lid in Somos Clear Resin
 ![FED3 clear lid](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/FED_clear_lid.jpg)
-It's nice to have the lid printed in a clear resin so you can see when its low on pellets without opening the lid. The best commercial printer for clear resin we've found is [WeNext](www.wenext.hk) in China (they ship worldwide). They print in [Somos WaterShed XC 11122](https://www.dsm.com/solutions/additive-manufacturing/en_US/products/stereolithography/somos-watershed.html), which comes out beautifully.  These lids are ~$7.50 each.  
+It's nice to have the lid printed in a clear resin so you can see when its low on pellets without opening the lid. The best commercial printer for clear resin we've found is [WeNext](www.wenext.hk) in China (they ship worldwide). They print in [Somos WaterShed XC 11122](https://www.dsm.com/solutions/additive-manufacturing/en_US/products/stereolithography/somos-watershed.html) which comes out beautiful and looks like clear acrylic.  These lids are ~$7.50 each.  
