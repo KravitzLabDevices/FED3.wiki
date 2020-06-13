@@ -5,18 +5,18 @@ FED3 was designed to be printed on FDM printers, in fact, most of the FED3 devic
 
 ## Sindoh 3DWox1 (PLA)
 ![Sindoh 3DWox1](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/IMG_20200526_173907.jpg)
-The most common printer we have used to design and print FED3 is the [Sindoh 3DWox1](https://3dprinter.sindoh.com/en/product/3dwox1). We have successfully printed and used entire FED3 devices with this printer in PLA. To get the highest quality prints we recommend slowing the print speed down to 20mm/s and printing all parts in the orientation in the STL files.  The housing will require supports, but no other parts will.  
+The most common printer we have used to design and print FED3 is the [Sindoh 3DWox1](https://3dprinter.sindoh.com/en/product/3dwox1). We have successfully printed and used entire FED3 devices with this printer in PLA. To get the highest quality prints we recommend slowing the print speed down to 20mm/s and printing all parts in the orientation in the STL files.  The housing will require supports, but no other parts will.  We estimate it to cost ~$5 in PLA filament to print all of the parts.
 
 ## HP MultijetFusion (Nylon PA12)
 ![HP MJF Nylon](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/FED3.png)
-We really like the [HP Multijet Fusion] (https://www8.hp.com/us/en/printers/3d-printers/products/multi-jet-fusion-5200.html) prints in Nylon PA12.  This printer is out of our price range to own, but we use [Shapeways](https://www.shapeways.com/) to print these parts. 
+We really like the [HP Multijet Fusion] (https://www8.hp.com/us/en/printers/3d-printers/products/multi-jet-fusion-5200.html) prints in Nylon PA12.  This printer is out of our price range to own, but we use [Shapeways](https://www.shapeways.com/) to print these parts. These prints are expensive (~$150 to print all parts) but the parts are beautiful.
 
 ## Markforged Mark II (Onxy)
 A colleague printed FED3 with the [Markforged Mark II[(https://markforged.com/mark-two/), and reported that it came out great!  More details to come.
 
 ## Steel nosepiece
-To reduce damage to the front of FED from the mice chewing on it, we have the pellet well or "nose" 3D printed in steel with [Shapeways](www.shapeways.com).  We use their "Black Steel" because it looks awesome but any color or even aluminum should work just as well for this.
+To reduce damage to the front of FED from the mice chewing on it, we have the pellet well or "nose" 3D printed in steel with [Shapeways](www.shapeways.com).  We use their "Black Steel" because it looks awesome but any color or even aluminum should work just as well for this.  Shapeways charges $15 for each metal part.
 
 ## Clear lid in Somos Clear Resin
 ![FED3 clear lid](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/FED_clear_lid.jpg)
-It's nice to have the lid printed in a clear resin so you can see when its low on pellets without opening the lid. The best commercial printer for clear resin we've found is [WeNext](www.wenext.hk) in China (they ship worldwide). They print in [Somos WaterShed XC 11122](https://www.dsm.com/solutions/additive-manufacturing/en_US/products/stereolithography/somos-watershed.html), which comes out beautifully.
+It's nice to have the lid printed in a clear resin so you can see when its low on pellets without opening the lid. The best commercial printer for clear resin we've found is [WeNext](www.wenext.hk) in China (they ship worldwide). They print in [Somos WaterShed XC 11122](https://www.dsm.com/solutions/additive-manufacturing/en_US/products/stereolithography/somos-watershed.html), which comes out beautifully.  These lids are ~$7.50 each.  
