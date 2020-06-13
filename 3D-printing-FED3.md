@@ -5,7 +5,7 @@ FED3 was designed to be printed on FDM printers, in fact, most of the FED3 devic
 
 ## Sindoh 3DWox1 (PLA)
 ![Sindoh 3DWox1](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/IMG_20200526_173907.jpg)
-The most common printer we have used to design and print FED3 is the [Sindoh 3DWox1](https://3dprinter.sindoh.com/en/product/3dwox1). We have successfully printed and used entire FED3 devices with this printer in PLA. To get the highest quality prints we recommend slowing the print speed down to 20mm/s and printing all parts in the orientation in the STL files.  The housing will require supports, but no other parts will.  We estimate it to cost ~$5 in PLA filament to print all of the parts.
+The most common printer we have used to design and print FED3 is the [Sindoh 3DWox1](https://3dprinter.sindoh.com/en/product/3dwox1). We have successfully printed and used entire FED3 devices with this printer in PLA. To get the highest quality prints we recommend slowing the print speed down to 20mm/s and printing all parts in the orientation in the STL files.  The housing will require supports, but no other parts will.  When you generate supports for the housing make sure there are none inside the pellet chute!  We estimate it to cost ~$5 in PLA filament to print all of the parts.
 
 ## HP MultijetFusion (Nylon PA12)
 ![HP MJF Nylon](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/FED3.png)
