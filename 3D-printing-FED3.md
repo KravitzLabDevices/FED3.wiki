@@ -15,7 +15,7 @@ We really like the [HP Multijet Fusion] (https://www8.hp.com/us/en/printers/3d-p
 A colleague printed FED3 with the [Markforged Mark II[(https://markforged.com/mark-two/), and reported that it came out great!  More details to come.
 
 ## Steel nosepiece
-To reduce damage to the front of FED from the mice chewing on it, we have the pellet well or "nose" 3D printed in steel with [Shapeways](www.shapeways.com).  We use their "Black Steel" because it looks awesome but any color or even aluminum should work just as well for this.  Shapeways charges $15 for each metal part.
+To reduce damage to the front of FED from the mice chewing on it, we have the pellet well or "nose" 3D printed in steel with [Shapeways](www.shapeways.com).  We use their "Black Steel" because it looks awesome but any color or even aluminum should work just as well for this.  Shapeways charges $15 for each metal part. If you print this in PLA or a plastic material you can glue it into the FED3 housing and if it gets damaged you can replace it.  In our experience the nosepieces can last a couple months even when printed in plastic, but they will need replacing at some point.
 
 ## Clear lid in Somos Clear Resin
 ![FED3 clear lid](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/FED_clear_lid.jpg)
