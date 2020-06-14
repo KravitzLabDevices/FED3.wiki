@@ -4,6 +4,8 @@ FED3 was designed to be printed on FDM printers, in fact, most of the FED3 devic
 
 ***
 
+***
+
 # Information about different 3D printers
 ## Sindoh 3DWox1 (PLA)
 ![Sindoh 3DWox1](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/IMG_20200526_173907.jpg)
@@ -16,7 +18,9 @@ We really like the [HP Multijet Fusion] (https://www8.hp.com/us/en/printers/3d-p
 ## Markforged Mark II (Onxy)
 A colleague printed FED3 with the [Markforged Mark II](https://markforged.com/mark-two/), and reported that it came out great!  More details to come.
 <p>
+
 ***
+
 <p>
 # Specialty printing for the nosepiece and lids
 ## Steel nosepiece
