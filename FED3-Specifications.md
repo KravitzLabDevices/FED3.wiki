@@ -5,8 +5,8 @@
 **Battery:** [Internal rechargeable 4400mAh battery at 3.7V](https://www.adafruit.com/product/354), provides ~7days of continuous use between charges<br>
 **Output port:** Single programmable input/output BNC jack.  FED3 uses 3.3V logic - if using the FED3 BNC port as an input use a maximum of 3.6V <br>
 **Material:** 3D parts can be printed in a [range of materials](https://github.com/KravitzLabDevices/FED3/wiki/3D-printing-FED3)<br>
-**Pellets:** FED3 dispenses 20mg precision food pellets, such as those made by [TestDiet](https://www.testdiet.com/) or [Bio-Serv](https://www.bio-serv.com/). 
+**Pellets:** FED3 dispenses 20mg precision food pellets, such as those made by [TestDiet](https://www.testdiet.com/) or [Bio-Serv](https://www.bio-serv.com/)
+<br>
+<br>
 
-<br>
-<br>
 ![FED3 exploded](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/FED_exploded.png)
