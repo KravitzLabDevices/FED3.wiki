@@ -3,3 +3,10 @@ If you are not familiar with FED3, check out the [FED3 Hackaday.io](https://hack
 ![](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/FED3.png)
 <p>
 
+
+***
+
+# Check out the Quickstart instructions [here](https://github.com/KravitzLabDevices/FED3/blob/master/doc/FED3%20quickstart%20instructions.pdf)
+
+
+***
