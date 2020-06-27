@@ -7,3 +7,7 @@ We have also learned of people using pellets with 30% fat content in FED3, infor
 <br>
 ![](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/Grain_Pellet.jpg) 
 
+<br>
+These are sucrose pellets, note how they keep their shape!<br>
+
+![](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/SucrosePelletsinFED.jpg)
