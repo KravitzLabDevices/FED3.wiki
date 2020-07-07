@@ -9,6 +9,19 @@ FED3 was designed to be printed on FDM printers, in fact, most of the FED3 devic
 ![Sindoh 3DWox1](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/IMG_20200526_173907.jpg)
 The most common printer we have used to design and print FED3 is the [Sindoh 3DWox1](https://3dprinter.sindoh.com/en/product/3dwox1). We have successfully printed and used entire FED3 devices with this printer in PLA. To get the highest quality prints we recommend slowing the print speed down to 20mm/s and printing all parts in the orientation in the STL files.  The housing will require supports, but no other parts will.  When you generate supports for the housing make sure there are none inside the pellet chute!  We estimate it to cost ~$5 in PLA filament to print all of the parts.
 
+## Prusa i3 MK3S (PLA)
+![Prusa](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/Prusa%20i3.jpg)
+Matthew Buczynski's lab at Virginia Tech bought the [Prusa i3 MK3S](https://shop.prusa3d.com/en/3d-printers/180-original-prusa-i3-mk3s-kit.html)
+because it has a large user base on the internet. This makes it pretty easy for students to get quick access to troubleshooting tips when the printer is not operating properly. We currently print parts using PLA at the settings (20mm/s). We’ve started using brass pellet trays (via Shapeways) and getting them to stay in place with a small dab of epoxy.
+
+## Form 2 (Resin)
+![Form2](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/Form2.jpg)
+Matthew Buczynski's lab at Virginia Techalso bought a [FormLabs Form2](https://formlabs.com/3d-printers/form-2/) resin printer to print high quality parts. There are a number of advantages resin printing, and if the optimal resin were identified it might be a great approach to building FED3 housing. These parts are damn near perfect, felt smooth to touch, and I couldn’t identify any layer lines at 50 micron resolution. Interestingly, these prints still produce about 1-4% error rate (similar to PLA filament prints). Additionally, resin printers are substantially easier to use than filament printers, and by comparison require substantially less day to day maintenance. Moreover, we estimated that each faceplate only costs ~$15 to print and you can print two per day.
+
+However, resin printing introduces a couple of new problems separate from standard filament printers. First, the parts were so perfect that we had a hard time disassembling them for cleaning. For this reason, we still print all non-essential parts (back housing, doors, lids) with PLA filament. Second, the standard resin (Black Resin, RS-F2-GPBK-04) did not hold up as well as filament under experimental use and the mice chewed at them more effectively (see picture). Additionally, the standard resin was susceptible to shear stress and occasionally cracked when mishandled by experimenters (or professors who start playing with them). We haven’t had the opportunity to test out other resins yet, but if an appropriate one that solved these problems could be identified I would wholeheartedly endorse using the FormLabs printers for FED construction.  
+
+
+
 ## HP MultijetFusion (Nylon PA12)
 ![HP MJF Nylon](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/FED3.png)
 We really like the [HP Multijet Fusion] (https://www8.hp.com/us/en/printers/3d-printers/products/multi-jet-fusion-5200.html) prints in Nylon PA12.  This printer is out of our price range to own, but we use [Shapeways](https://www.shapeways.com/shops/ferrulemounts) to print these parts. These prints are expensive (~$150 to print all parts) but the parts come out perfect.  They do offer an [education discount](https://www.shapeways.com/education-discount) for students and educators. 
