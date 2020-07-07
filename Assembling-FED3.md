@@ -11,8 +11,5 @@ This page assumes you already have assembled FED3 electronics, either from the D
 [M3 set screw, 6mm](https://www.amazon.com/gp/product/B01AXVS7RS/)<br>
 [(Optional) Soldering iron tip for inserting brass inserts](https://www.amazon.com/Heat-Set-Installation-Compatible-Soldering-Connecting/dp/B078K72615/). This special tip is not strictly necessary, it just makes things easier than using a normal soldering iron tip.<p> 
 
-3. Install the brass insert into the pellet disk following this video.
-[![](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/BrassInsert.png)](https://www.youtube.com/watch?v=l7WstkQrMr8 "How to install brass insert in pellet disk")
-
-4. Assemble FED3 following the instructions in this video.<br>
-[![](https://github.com/KravitzLabDevices/FED3/blob/master/photos/VideoThumbnail.png)](http://www.youtube.com/watch?v=y50NpnxcQCg "FED assembly instructions")
+3. Assemble FED3 following the instructions in this video.<br>
+[![](https://github.com/KravitzLabDevices/FED3/blob/master/photos/VideoThumbnail.png)](https://www.youtube.com/watch?v=3kBaFsYON4U&feature=youtu.be")
