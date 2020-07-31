@@ -1,6 +1,5 @@
 ### The OEPS FED3 is not detected in the Arduino IDE and will not flash when I connect to the microUSB port on the PCB
 You must use the microUSB port on the Adalogger M0 board to flash the OEPS FED3.  The microUSB port on the OEPS PCB is for charging only.  
-<br>
 ### I see "Check SD Card!" on the display and the Neopixel strip illuminates in red
 This indicates that you do not have a valid SD card inserted into FED3.  FED3 requires an SD card to operate (you can disable this requirement in the code but without a card it won't record any data!)
 
