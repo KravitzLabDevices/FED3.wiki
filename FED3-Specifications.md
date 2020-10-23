@@ -8,8 +8,8 @@
 **Pellets:** FED3 dispenses 20mg precision food pellets, such as those made by [TestDiet](https://www.testdiet.com/) or [Bio-Serv](https://www.bio-serv.com/)
 <br>
 <br>
-![Pinout diagram](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/Pinouts.png)
+![Pinout diagram](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/Pinouts.png)
 <br>
 <br>
 
-![FED3 exploded](https://raw.githubusercontent.com/KravitzLabDevices/FED3/master/photos/FED_exploded.png)
+![FED3 exploded](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/FED_exploded.png)
