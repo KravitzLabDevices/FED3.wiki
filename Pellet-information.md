@@ -1,3 +1,4 @@
+### Pellets used with FED3 should be 20mg in size.  Smaller than this will likely not be detected by the pellet well, and larger may not fit through the dispensing mechanism.  We have successfully used the 20mg pellets from the vendors below:
 # Sucrose pellets
 Sucrose pellets [(Product 5TUT from TestDiet)](https://www.testdiet.com/Diet-Enrichment-Products/Lab-Treat-Tablets-and-Pellets/index.html), create very little pellet dust and have few issues with jamming.  These are the best choice for running FED3 with the lowest maintenance in reward based tasks.  Pellets still should be checked regularly when running multi-day experiments.<br>
 <br>
