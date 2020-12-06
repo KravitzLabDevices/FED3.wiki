@@ -14,7 +14,7 @@ Grain-based pellets [(Product 5TUM from TestDiet)](https://www.testdiet.com/Diet
 Bio-Serv makes pellets with a higher content of fat.  The HFD pellets (Product F07687 from [Bio-Serv](https://www.bio-serv.com/)) have a similar consistency as the grain pellets. They also crumble easily but can be used with FED3 with regularly checking and cleaning to reduce dispensing issues.  They are 27% HFD, which is the highest fat content that we have found in pellets.   
 <br>
 <br>
-![](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/HighFatPellets.jpg)
+![](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/HighFatPellets_rotated.jpg)
 
 <br>
 
