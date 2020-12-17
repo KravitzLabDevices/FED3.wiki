@@ -1,5 +1,7 @@
 ### The OEPS FED3 is not detected in the Arduino IDE and will not flash when I connect to the microUSB port on the PCB
-You must use the microUSB port on the Adalogger M0 board to flash the OEPS FED3.  The microUSB port on the OEPS PCB is for charging only.  
+There are two potential issues here:
+1) You must use the microUSB port on the Adalogger M0 board to flash the OEPS FED3.  The microUSB port on the OEPS PCB is for charging only.  
+2) The Adafruit Adalogger board needs to be in boot loader mode to accept code.  To do this, "double-click" (2 rapid pushes) the reset button.  The red LED on the board will start "breathing" indicating it is in boot loader more, see video of what the LED should look like [here](https://www.youtube.com/watch?v=-Ce02eltnIw).
 
 ### The date and time on my FED3 are wrong
 The date and time are set on the real time clock (RTC) chip and maintained with a CR1220 coin cell battery that should last about 5 years. If you suspect the battery has died you can replace it, CR1220s are very cheap. If the battery is good but the time is set incorrectly, you will have to flash a [clock setting script](https://github.com/KravitzLabDevices/FED3/blob/master/ArduinoCode/FED3_OEPS_SetClock_021020.ino) to set the time. Flash this script and you should see the correct time and date appear on the screen of the FED3.  Then reflash the [latest FED3 code](https://github.com/KravitzLabDevices/FED3/tree/master/ArduinoCode).
