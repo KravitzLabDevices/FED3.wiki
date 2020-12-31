@@ -3,7 +3,7 @@ The first version of the Feeding Experimentation Device (FED1) was created by Ka
 
 FED1 was used to collect data in the following publications:<br>
 [Coordinated ramping of dorsal striatal pathways preceding food approach and consumption](https://www.jneurosci.org/content/38/14/3547.abstract)<br>
-[Defined Paraventricular Hypothalamic Populations Exhibit Differential Responses to Food Contingent on Caloric State](https://pubmed.ncbi.nlm.nih.gov/30472090/)<br>
+[Need-based prioritization of behavior](https://elifesciences.org/articles/44527)<br>
 [Defined Paraventricular Hypothalamic Populations Exhibit Differential Responses to Food Contingent on Caloric State](https://www.sciencedirect.com/science/article/pii/S155041311830648X)<br>
 
 
@@ -21,6 +21,7 @@ FED1 was used to collect data in the following publications:<br>
 [Rodent Arena Tracker (RAT): A Machine Vision Rodent Tracking Camera and Closed Loop Control System](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7221356/)<br>
 [Central and peripheral GLP-1 systems independently and additively suppress eating](https://www.biorxiv.org/content/10.1101/2020.08.03.234427v1.abstract)<br>
 [Ventral arkypallidal neurons modulate accumbal firing to promote reward consumption](https://www.biorxiv.org/content/10.1101/2020.04.01.020099v1.abstract)<br>
+[A role for the locus coeruleus in the modulation of feeding](https://www.biorxiv.org/content/10.1101/2019.12.18.881599v1.abstract)<br>
 
 
 
