@@ -3,9 +3,9 @@ https://pubmed.ncbi.nlm.nih.gov/27060385/<br>
 https://pubmed.ncbi.nlm.nih.gov/28287564/<br>
 
 FED1 was used to collect data in the following publications:<br>
-https://pubmed.ncbi.nlm.nih.gov/30472090/<br>
-https://pubmed.ncbi.nlm.nih.gov/30907726/<br>
-https://pubmed.ncbi.nlm.nih.gov/29523623/<br>
+[Coordinated ramping of dorsal striatal pathways preceding food approach and consumption](https://www.jneurosci.org/content/38/14/3547.abstract)<br>
+[Defined Paraventricular Hypothalamic Populations Exhibit Differential Responses to Food Contingent on Caloric State](https://pubmed.ncbi.nlm.nih.gov/30472090/)<br>
+[Defined Paraventricular Hypothalamic Populations Exhibit Differential Responses to Food Contingent on Caloric State](https://www.sciencedirect.com/science/article/pii/S155041311830648X)<br>
 
 
 <p>
