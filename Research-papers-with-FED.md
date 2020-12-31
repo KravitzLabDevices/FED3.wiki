@@ -1,6 +1,5 @@
-The first version of the Feeding Experimentation Device (FED1) was created by Katrina Nguyen and colleagues in the Kravitz lab, and was released as an open-source design, described in two publications:<br>
-https://pubmed.ncbi.nlm.nih.gov/27060385/<br>
-https://pubmed.ncbi.nlm.nih.gov/28287564/<br>
+The first version of the Feeding Experimentation Device (FED1) was created by Katrina Nguyen and colleagues in the Kravitz lab, and was released as an open-source design in 2016:<br>
+[ Feeding Experimentation Device (FED): A flexible open-source device for measuring feeding behavior ](https://pubmed.ncbi.nlm.nih.gov/27060385/)<br>
 
 FED1 was used to collect data in the following publications:<br>
 [Coordinated ramping of dorsal striatal pathways preceding food approach and consumption](https://www.jneurosci.org/content/38/14/3547.abstract)<br>
@@ -14,9 +13,7 @@ FED1 was used to collect data in the following publications:<br>
 
 <p>
 
-[FED3](https://hackaday.io/project/106885-feeding-experimentation-device-3-fed3) was a further improvement that added operant training capabilities to FED.  <p> 
-
-FED3 has been used to collect data in the following publications:<br>
+[FED3](https://hackaday.io/project/106885-feeding-experimentation-device-3-fed3) was a further improvement that added operant training capabilities to FED. FED3 was used in the following publications:<br>
 [High-fat food biases hypothalamic and mesolimbic expression of consummatory drives](https://www.nature.com/articles/s41593-020-0684-9)<br>
 [Deficits across multiple behavioral domains align with susceptibility to stress in 129S1/SvImJ mice](https://www.sciencedirect.com/science/article/pii/S2352289520300527?via%3Dihub)<br>
 [A Vagal-NTS Neural Pathway that Stimulates Feeding](https://www.sciencedirect.com/science/article/pii/S096098222031143X)<br>
