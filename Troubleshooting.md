@@ -13,6 +13,10 @@ This indicates that you do not have a valid SD card inserted into FED3.  FED3 re
 You may be experiencing an issue with the Adafruit SAMD Boards package, which you install in the Boards Manager of the Arduino IDE. When Adafruit released version 1.5.6 something changed in how the Adalogger communicates with the SD card.  Versions including 1.5.5 and below work with the FED3 code, while versions including 1.5.6 and above do not (Adafruit is on verison 1.6 currently).  So far we haven't figured out why this is happening but you can work around it by downgrading your Adafruit SAMD Boards package to 1.5.5.  To do this, go to the boards manager, find the "Adafruit SAMD Boards" package and click on the "Select version" drop down menu.  Then choose 1.5.5 and install that.  You should then re-start the Arduino and re-flash the FED code. It is fine to run FED3 with the older Adafruit SAMD Boards package.
 <br>
 
+### FED3 is sluggish to start up, it takes a few seconds before anything happens
+FED3 initializes the SD card during its startup routine and if the card contains a lot (>100) of datafiles this can cause delays at startup. It's not a problem but if you want to make the startup snappier try removing some of the files on the SD card.
+
+<br>
 ***
 
 ## For other inquiries, please join the [Google group](https://groups.google.com/forum/#!forum/fedforum)
