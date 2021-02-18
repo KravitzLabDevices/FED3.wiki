@@ -5,7 +5,7 @@ This page assumes you already have assembled FED3 electronics, either from the D
 1. Print all of the [FED3 3D parts](https://github.com/KravitzLabDevices/FED3/tree/main/3Dfiles)<p>
 2. Purchase the following small hardware parts: <br>
 [M4-0.7x10mm countersunk screws](https://www.amazon.com/gp/product/B07BS58M9L/)<br>
-[M4-0.7 nuts](https://www.amazon.com/uxcell-Metric-Stainless-Hexagon-Silver/dp/B07H3VF3BF/)<br>
+[M4-0.7 hex lock nuts with nylon insert](https://www.amazon.com/SpzcdZa-Stainless-Industrial-Construction-Fasteners/dp/B08LMNFS5P/)<br>
 [#4 X 1/4" Stainless Pan Head Phillips Wood Screw](https://www.amazon.com/Stainless-Phillips-Screws-Bolt-Dropper/dp/B07D1LPCPN/)<br>
 [Brass Threaded Insert, M3 x 4mm L x 5.4mm](https://www.amazon.com/gp/product/B07LBRB5HL/)<br>
 [M3 set screw, 6mm](https://www.amazon.com/gp/product/B01AXVS7RS/)<br>
