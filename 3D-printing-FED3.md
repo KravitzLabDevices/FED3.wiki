@@ -1,6 +1,6 @@
 FED3 was designed to be printed on FDM printers, in fact, most of the FED3 devices we have made were printed on relative cheap printers in PLA.  That said, if you have access (or funds) to use professional 3D printers you will get nicer parts.  This page will give some tips and overviews of different printers we and others have used to print FED3. 
 
-**The information on this page is not an endorsement of specific products or companies. Products and company names are mentioned solely to provide information about users experience with them.  We get no compensation from links or information on this page.**
+**The information on this page is not an endorsement of specific products or companies. Specific products and company names are mentioned solely to provide information, we get no compensation from any of them.**
 
 ***
 
