@@ -3,10 +3,10 @@ This page assumes you already have assembled FED3 electronics, either from the D
 ![FED3_electronics](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/IMG_20191204_204304.jpg)
 
 1. Print all of the [FED3 3D parts](https://github.com/KravitzLabDevices/FED3/tree/main/3Dfiles)<p>
-2. Purchase the following small hardware parts: <br>
+2. Purchase the following small hardware parts (please check the part details before ordering - sometimes Amazon sellers change the part for a different size but keep the same link): <br>
 [M4-0.7 x 10mm countersunk screws](https://www.amazon.com/gp/product/B07BS58M9L/)<br>
 [M4-0.7 hex lock nuts with nylon insert](https://www.amazon.com/SpzcdZa-Stainless-Industrial-Construction-Fasteners/dp/B08LMNFS5P/)<br>
-[#4 X 1/4" Stainless Pan Head Phillips Wood Screw](https://www.amazon.com/Stainless-Phillips-Screws-Bolt-Dropper/dp/B07D1LPCPN/)<br>
+[#4 X 1/4" Stainless Pan Head Phillips Wood Screw](https://www.amazon.com/Stainless-Phillips-Screws-Bolt-Dropper/dp/B07D1KKVRX)<br>
 [Brass Threaded Insert, M3 x 4mm L x 5.4mm](https://www.amazon.com/gp/product/B07LBRB5HL/)<br>
 [M3 set screw, 6mm](https://www.amazon.com/gp/product/B01AXVS7RS/)<br>
 [(Optional) Soldering iron tip for inserting brass inserts](https://www.amazon.com/Heat-Set-Installation-Compatible-Soldering-Connecting/dp/B078K72615/). This special tip is not strictly necessary, it just makes things easier than using a normal soldering iron tip.<p> 
