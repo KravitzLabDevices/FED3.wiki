@@ -6,7 +6,7 @@ Want multi-color controllable LEDs inside of the nosepokes?  Here is a simple mo
 
 You will also need two Neopixel LEDs ($6 for a [10-pack from Adafruit](https://www.adafruit.com/product/2761))<br>
 And two 10uF SMD capacitors (~6 cents each from [Digikey](https://www.digikey.pt/product-detail/pt/taiyo-yuden/TMK212BBJ106KG-T/587-2985-1-ND/2714178))<br>
-Finally, to make it look nice inside the housing, I use 3mm clear plastic plugs I found on [Amazon](https://www.amazon.com/gp/product/B08DNMKZRN)<br>
+Finally, to make it look nice inside the housing, I use 3mm clear plastic plugs I found on [Amazon](https://www.amazon.com/gp/product/B08DNMKZRN). <br> <br>
 Instructional video for this mod:<br> [<img src="https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/PokeLightPhoto.png">](https://www.youtube.com/watch?v=2TXF03GLWG8)
 
 
