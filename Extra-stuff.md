@@ -1,3 +1,5 @@
+# This page will include FED3 extras, accessories, etc.
+
 ## Short battery extension cable
 The battery connection on FED3 is pretty annoying, as it is right next to the stepper and is difficult to plug in when swapping batteries.  As a workaround I looked for a small 2-pin LiPo extension cable but couldn't find one online.  So I designed a small PCB to fit this need.  Here is a link where you can purchase it from Oshpark, the PCB costs ~25 cents each.<p>
 <a href="https://oshpark.com/shared_projects/pvPHkb7Y"><img src="https://oshpark.com/packs/media/images/badge-5f4e3bf4bf68f72ff88bd92e0089e9cf.png" alt="Order from OSH Park"></img></a>
