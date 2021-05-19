@@ -2,6 +2,8 @@
 Want multi-color controllable LEDs inside of the nosepokes?  Here is a simple mod to add them!  It costs ~$7 to get an individually controllable RGBW LED inside of each poke, and will require some SMD soldering but is a relatively simple mod.  You can purchase the PCB from Oshpark for ~$6 each in sets of 3:<br><br>
 <a href="https://oshpark.com/shared_projects/JKrlNyqD"><img src="https://oshpark.com/packs/media/images/badge-5f4e3bf4bf68f72ff88bd92e0089e9cf.png" alt="Order from OSH Park"></img></a>
 
+PCB design files are also [here](https://github.com/KravitzLabDevices/FED3/tree/main/Electronics/FED3_nosepoke_LEDs_addon_PCB) so you can use any PCB manufacturer.
+
 Instructional video for this mod:<br> [<img src="https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/PokeLightPhoto.png">](https://www.youtube.com/watch?v=2TXF03GLWG8)
 
 
