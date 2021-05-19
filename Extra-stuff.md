@@ -1,7 +1,7 @@
 # This page will include FED3 extras, accessories, etc.
 
 ## FED3 nosepoke lights
-Want multi-color controllable LEDs inside of the nosepokes?  This is a small mod to add that!  Costs ~$7 to get an individually controllable RGBW LED inside of each poke. You can purchase the PCB from Oshpark for ~$6 each in sets of 3:<br><br>
+Want multi-color controllable LEDs inside of the nosepokes?  Here is a simple mod to add them!  It costs ~$7 to get an individually controllable RGBW LED inside of each poke, and will require some SMD soldering but is a relatively simple mod.  You can purchase the PCB from Oshpark for ~$6 each in sets of 3:<br><br>
 <a href="https://oshpark.com/shared_projects/JKrlNyqD"><img src="https://oshpark.com/packs/media/images/badge-5f4e3bf4bf68f72ff88bd92e0089e9cf.png" alt="Order from OSH Park"></img></a>
 
 You will also need two bare Neopixel LEDs ($6 for a [10-pack from Adafruit](https://www.adafruit.com/product/2761))<br>
