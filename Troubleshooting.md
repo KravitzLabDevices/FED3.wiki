@@ -19,6 +19,6 @@ Jamming is a potential problem with any pellet dispenser. If you FED3 is jamming
 <br>
 ***
 
-## For other inquiries, please join the [Google group](https://groups.google.com/forum/#!forum/fedforum)
+## For other inquiries, please post on the [Google group](https://groups.google.com/forum/#!forum/fedforum)
 
 ***
