@@ -16,6 +16,12 @@ FED3 initializes the SD card and file structure during startup and if the card c
 ### FED3 is jamming
 Jamming is a potential problem with any pellet dispenser. If you FED3 is jamming the most likely cause is that the pellet disk is rubbing against the inside of the hopper and the friction is stopping the FED3 disk from dispensing. To address this, first remove all pellets and blow out any pellet dust with compressed air. Cleaning the hopper out with compressed air regularly is a good idea to keep things moving smoothly. Then start a dispensing routine and watch (and listen) to see if the disk is rubbing on the hopper.  If so, loosen the screws holding the motor in place and adjust the motor to stop the rubbing.  Let the motor turn for several minutes after adjustment to confirm the disk moves smoothly before trying again with pellets.
 
+### FED3 battery life is too short
+You can troubleshoot the power draw with a cheap USB power meter.  These cost ~$15 online.  Disconnect the battery and power FED3 via the microUSB port with one of these meters to measure power draw.  When sleeping, FED3 should draw ~8.5mA of current.  It enters sleep whenever it is waiting for poke input, so start an FR1 session and check the current when it starts up.  If it's more than 8.5mA there is something wrong.
+
+One possibility is that the brand or model of SD card can affect the battery life of FED3. We have found the SanDisk EDGE 8GB cards (pictured on the right) to work well with FED3, and will idle at a very low power draw.  We have also noted that some other cards, such as the Kingston 8GB card pictured on the left, will idle at ~20mA of current draw.  This  can shorten FED3s battery life by >50%!  
+![Two brands of SD card](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/sd%20cards.png)
+
 <br>
 ***
 
