@@ -8,7 +8,7 @@ This page assumes you already have assembled FED3 electronics, either from the D
 [M4-0.7 hex lock nuts with nylon insert](https://www.amazon.com/SpzcdZa-Stainless-Industrial-Construction-Fasteners/dp/B08LMNFS5P/)<br>
 [#4 X 1/4" Stainless Pan Head Phillips Wood Screw](https://www.amazon.com/Stainless-Phillips-Screws-Bolt-Dropper/dp/B07D1KKVRX)<br>
 [Brass Threaded Insert, M3 x 4mm L x 5.4mm](https://www.amazon.com/gp/product/B07LBRB5HL/)<br>
-[M3 set screw, 6mm](https://www.amazon.com/gp/product/B01AXVS7RS/)<br>
+[M3 set screw, 10mm](https://www.amazon.com/JT-Custom-Socket-Screws-Stainless/dp/B072XWCQNW)<br>
 [(Optional) Soldering iron tip for inserting brass inserts](https://www.amazon.com/Heat-Set-Installation-Compatible-Soldering-Connecting/dp/B078K72615/). This special tip is not strictly necessary, it just makes things easier than using a normal soldering iron tip.<p> 
 
 3. Assemble FED3 following the instructions in this video.<br>
