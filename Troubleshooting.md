@@ -7,6 +7,8 @@ There are three potential solutions to this:
 ### The date and time on my FED3 are wrong
 The date and time are set on the real time clock (RTC) chip and maintained with a CR1220 coin cell battery that should last about 5 years. If the battery has died or is not inserted correctly you may see a time of 165/165/2165 on the screen.  If this happens replace the CR1220 battery. If the battery is good but the time is set incorrectly, you will have to set the time again by flashing the "SetClock" example that comes with the FED3 library.  After flashing this you will see the correct date and time on the screen and you can re-flash your behavioral code to operate FED3.
 
+> The RTC will drift, it is recommended that you flash `SetClock.ino` often to keep the clocks in the correct time (<1 min error). 
+
 ### I see "Check SD Card!" on the display at startup and the Neopixel strip illuminates in red
 This indicates that FED3 cannot find a valid SD card at startup.  FED3 requires a valid SD card to boot. If you are having trouble with a specific SD card you can try re-formatting it with the [formatting tool](https://www.sdcard.org/downloads/formatter/) developed by the SD association or replacing that card.
 
