@@ -6,7 +6,7 @@ If you are not familiar with FED3, check out the [FED3 Hackaday.io](https://hack
 
 ***
 
-# Check out the Quickstart instructions [here](https://github.com/KravitzLabDevices/FED3/blob/main/doc/FED3%20quickstart%20instructions.pdf)
+# Check out the Quickstart instructions [here](https://github.com/KravitzLabDevices/FED3/blob/main/Archive/doc/FED3%20quickstart%20instructions.pdf)
 
 
 ***
