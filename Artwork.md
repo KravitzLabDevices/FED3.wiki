@@ -1,5 +1,6 @@
-## This page has artwork of FED3 that is in the public domain.  
-These drawings were done by Ethan Tyler at the National Institutes of Health [Medical Arts](https://www.ors.od.nih.gov/mab/Pages/default.aspx).  Feel free to use these in presentations, publications, etc. The first two images are vector (SVG) format.
+## This page has artwork of FED3 that is in the public domain - feel free to use and modify however you want!
+
+The line drawings were done by Ethan Tyler at the National Institutes of Health [Medical Arts](https://www.ors.od.nih.gov/mab/Pages/default.aspx).  
 
 ![Mouse_at_FED](https://raw.githubusercontent.com/KravitzLabDevices/FED3/01085913983f33dc491a9293be58c3e750921b79/photos/mouse_feeder.svg)
 ![Obese_Mouse_at_Feeder](https://raw.githubusercontent.com/KravitzLabDevices/FED3/01085913983f33dc491a9293be58c3e750921b79/photos/mouse_obese_feeder.svg)
