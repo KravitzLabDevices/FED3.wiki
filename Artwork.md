@@ -12,3 +12,6 @@ The line drawings were done by Ethan Tyler at the National Institutes of Health 
 ![3D Render4](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/4.jpg)
 
 
+![5](https://github.com/user-attachments/assets/ed7f157a-efe9-404a-ab84-59ef235904e4)
+![1](https://github.com/user-attachments/assets/2a00bf04-b197-4c28-8d34-906a321e71f5)
+![4](https://github.com/user-attachments/assets/feda8360-da4e-41f5-a9f7-0ba13654ad63)
