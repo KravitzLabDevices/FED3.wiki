@@ -1,4 +1,4 @@
-### The OEPS FED3 is not detected in the Arduino IDE and will not flash when I connect to the microUSB port on the PCB
+[### The OEPS FED3 is not detected in the Arduino IDE and will not flash when I connect to the microUSB port on the PCB
 There are three potential solutions to this:
 1) The small switch must be in the "ON" position to flash the FED3.
 2) You must use the microUSB port on the Adalogger M0 board to flash the OEPS FED3.  The microUSB port on the OEPS PCB is for charging only.  
@@ -30,3 +30,4 @@ One possibility is that the brand or model of SD card can affect the battery lif
 ## For other inquiries, please post on the [Google group](https://groups.google.com/forum/#!forum/fedforum)
 
 ***
+](https://github.com/KravitzLab/KreedLabWiki/wiki/FED3-Troubleshooting)
