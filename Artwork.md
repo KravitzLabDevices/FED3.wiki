@@ -15,3 +15,4 @@ The line drawings were done by Ethan Tyler at the National Institutes of Health 
 ![5](https://github.com/user-attachments/assets/ed7f157a-efe9-404a-ab84-59ef235904e4)
 ![1](https://github.com/user-attachments/assets/2a00bf04-b197-4c28-8d34-906a321e71f5)
 ![4](https://github.com/user-attachments/assets/feda8360-da4e-41f5-a9f7-0ba13654ad63)
+![Bandit schematic](https://github.com/user-attachments/assets/a32cd067-ad31-4fc4-88d4-26b5c5cf0c0b)
