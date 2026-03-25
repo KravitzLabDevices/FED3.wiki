@@ -2,7 +2,7 @@ This page assumes you already have assembled FED3 electronics, either from the D
 
 ![FED3_electronics](https://raw.githubusercontent.com/KravitzLabDevices/FED3/main/photos/IMG_20191204_204304.jpg)
 
-1. Print all of the [FED3 3D parts](https://github.com/KravitzLabDevices/FED3/tree/main/3Dfiles)<p>
+1. Print all of the [FED3 3D parts](https://github.com/KravitzLabDevices/FED3/tree/main/3Ddesigns)<p>
 2. Purchase the following small hardware parts (please check the part details before ordering, you can find them online, but as vendors often change links for these small parts I am no longer linking to any specific parts: <br>
 M4-0.7 x 10mm countersunk screws <br>
 M4-0.7 hex lock nuts with nylon insert <br>
